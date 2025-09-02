@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      text-align: center;
+
+      /* 🎬 Dein GIF als Hintergrund */
+     background: url("animiert logo.gif") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .about-box {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px 30px;
+      border-radius: 16px;
+      max-width: 600px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 2rem;
+    }
+
+    p {
+      margin: 0;
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="about-box">
+    <h1>About me</h1>
+    <p> Hey, ich bin Can, 25 Jahre alt, Kurde aus Dersim (Türkei) und komme aus Köln. Streaming war schon lange mein Traum – angefangen habe ich damals noch ganz entspannt über die PlayStation mit Fortnite.
+
+2023 habe ich mir dann gesagt: „Komm, mach das, worauf du wirklich Bock hast – das Leben ist zu kurz.“ Nachdem meine Katze im April gestorben ist, war das für mich der letzte Schubser. Also habe ich einen Monat später am Flughafen angefangen zu arbeiten, um mir meinen Traum zu finanzieren.
+
+Ein Jahr lang habe ich durchgezogen und mir nach und nach ein 10k-Setup aufgebaut. Klar, dafür musste ich einiges opfern – Freundschaften, Zeit und auch die Zustimmung von meinem Vater. Aber am Ende zählt für mich eins: ich streame jetzt und lebe meinen Traum.
+
+Seit September 2023 bin ich also offiziell Streamer – und ready für alles, was noch kommt. </p>
+  </div>
+</body>
+</html>
